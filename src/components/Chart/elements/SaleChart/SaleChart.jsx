@@ -41,7 +41,6 @@ const SaleChart = () => {
         <div className={styles.chartHeader}>
           <div className={styles.headerInfo}>
             <div className={styles.badge}>
-              <span className={styles.badgePulse}></span>
               ANALYTICS REPORT
             </div>
             <h2 className={styles.title}>

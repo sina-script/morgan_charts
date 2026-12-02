@@ -1,0 +1,121 @@
+:root {
+  --color-bg-deep: #0c0d10;
+  --color-charcoal-border: #23252d;
+  --color-orange-glow: rgba(255, 107, 0, 0.18);
+  --color-orange: #ff6b00;
+  --color-gray-muted: #8b91a0;
+}
+
+.chartsWrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-bg-deep);
+  background-image: 
+    radial-gradient(circle at 15% 10%, rgba(255, 107, 0, 0.04) 0%, transparent 40%),
+    radial-gradient(circle at 85% 60%, rgba(255, 107, 0, 0.03) 0%, transparent 45%);
+  padding: 3.5rem 1.5rem 5rem;
+  box-sizing: border-box;
+  direction: ltr;
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* --- هدر بخش کلی کانتینر --- */
+.sectionIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 107, 0, 0.08);
+  border: 1px solid rgba(255, 107, 0, 0.25);
+  color: var(--color-orange);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.tagDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-orange);
+  box-shadow: 0 0 8px var(--color-orange);
+}
+
+.mainTitle {
+  margin: 0 0 0.85rem;
+  color: #ffffff;
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.mainTitle span {
+  color: var(--color-orange);
+}
+
+.description {
+  margin: 0;
+  color: var(--color-gray-muted);
+  font-size: 1rem;
+  max-width: 620px;
+  line-height: 1.6;
+}
+
+/* --- ساختار چیدمان چارت‌ها --- */
+.chartsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  width: 100%;
+}
+
+.chartSlot {
+  width: 100%;
+  border-radius: 24px;
+  transition: transform 0.25s ease;
+}
+
+/* --- ریسپانسیو (Responsive) --- */
+@media (max-width: 900px) {
+  .chartsWrapper {
+    padding: 2.5rem 1rem 3.5rem;
+  }
+
+  .sectionIntro {
+    margin-bottom: 2.5rem;
+  }
+
+  .chartsGrid {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .mainTitle {
+    font-size: 1.65rem;
+  }
+
+  .description {
+    font-size: 0.88rem;
+  }
+
+  .tag {
+    font-size: 0.65rem;
+    padding: 0.25rem 0.65rem;
+  }
+}

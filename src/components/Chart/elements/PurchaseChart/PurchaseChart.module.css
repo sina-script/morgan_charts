@@ -1,0 +1,277 @@
+.section {
+  --orange: #ff842f;
+  --text: #f5f5f6;
+  --muted: #92959f;
+  --border: #303238;
+
+  width: 100%;
+  padding: 96px 24px;
+  background:
+    radial-gradient(
+      circle at 78% 5%,
+      rgba(255, 132, 47, 0.1),
+      transparent 32%
+    ),
+    #101114;
+  color: var(--text);
+  direction: ltr;
+  font-family: inherit;
+}
+
+.section *,
+.section *::before,
+.section *::after {
+  box-sizing: border-box;
+}
+
+.container {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+}
+
+.heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+  color: var(--orange);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.eyebrowDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 12px var(--orange);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 750;
+  letter-spacing: -2px;
+  line-height: 1.15;
+}
+
+.title span {
+  color: var(--orange);
+}
+
+.description {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.headingBadge,
+.currencyBadge {
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  color: #c1c3c9;
+  font-weight: 700;
+}
+
+.headingBadge {
+  margin-bottom: 5px;
+  padding: 10px 14px;
+  border-radius: 9px;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+}
+
+.chartCard {
+  position: relative;
+  overflow: hidden;
+  padding: 30px 30px 16px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: linear-gradient(145deg, #1d1f24, #18191e);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+}
+
+.chartCard::before {
+  position: absolute;
+  top: -110px;
+  right: -80px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 118, 38, 0.13),
+    transparent 68%
+  );
+  content: "";
+  pointer-events: none;
+}
+
+.cardHeader {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.cardOverline,
+.summaryLabel {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.cardHeader h3 {
+  margin: 7px 0 0;
+  font-size: 23px;
+  letter-spacing: -0.5px;
+}
+
+.currencyBadge {
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 11px;
+  letter-spacing: 0.7px;
+}
+
+.chartViewport {
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-color: #555860 transparent;
+  scrollbar-width: thin;
+}
+
+.chart {
+  width: 100%;
+  min-width: 720px;
+  height: 370px;
+}
+
+.chartFooter {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  color: #858892;
+  font-size: 11px;
+}
+
+.swipeHint {
+  display: none;
+  color: var(--orange);
+  white-space: nowrap;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.summaryCard {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  padding: 24px 26px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: #191b20;
+}
+
+.summaryCard > div:last-child {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.summaryIconHigh,
+.summaryIconLow {
+  display: grid;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 25px;
+}
+
+.summaryIconHigh {
+  background: rgba(255, 132, 47, 0.13);
+  color: var(--orange);
+}
+
+.summaryIconLow {
+  background: rgba(173, 176, 185, 0.12);
+  color: #c4c6cd;
+}
+
+.summaryCard strong {
+  margin: 5px 0 2px;
+  font-size: clamp(26px, 3vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.summaryMonth {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding: 72px 16px;
+  }
+
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .chartCard {
+    padding: 24px 16px 16px;
+    border-radius: 18px;
+  }
+
+  .chart {
+    height: 340px;
+  }
+
+  .swipeHint {
+    display: inline;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .chartFooter {
+    font-size: 10px;
+  }
+
+  .summaryCard {
+    padding: 20px;
+  }
+}
