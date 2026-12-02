@@ -14,8 +14,7 @@ const Header = () => {
             </svg>
           </div>
           <div className={styles.brandText}>
-            <span className={styles.brandTitle}>NOVA</span>
-            <span className={styles.brandBadge}>PRO</span>
+            <span className={styles.brandTitle}>Morgan Chart</span>
           </div>
         </div>
 
