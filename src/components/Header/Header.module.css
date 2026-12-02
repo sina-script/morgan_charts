@@ -1,0 +1,266 @@
+:root {
+  --color-bg-dark: #0f1012;
+  --color-charcoal: #17181c;
+  --color-charcoal-light: #23252b;
+  --color-gray-border: #2d3039;
+  --color-gray-text: #9ba1b0;
+  --color-gray-light: #e4e7ec;
+  --color-orange-primary: #ff6b00;
+  --color-orange-glow: rgba(255, 107, 0, 0.28);
+  --color-orange-gradient: linear-gradient(135deg, #ff8533 0%, #ff5500 100%);
+}
+
+.headerWrapper {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(18, 19, 23, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-gray-border);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  direction: ltr;
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 72px;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.logoIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--color-orange-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 4px 15px var(--color-orange-glow);
+  transition: transform 0.25s ease;
+}
+
+.logoIcon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.brand:hover .logoIcon {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.brandText {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.brandTitle {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.brandBadge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: var(--color-charcoal-light);
+  color: var(--color-orange-primary);
+  border: 1px solid rgba(255, 107, 0, 0.3);
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+
+.navMenu {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  background: rgba(29, 31, 38, 0.6);
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navLink {
+  position: relative;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--color-gray-text);
+  padding: 0.25rem 0.2rem;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.navLink:hover {
+  color: #ffffff;
+}
+
+.navLink.active {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.activeDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--color-orange-primary);
+  box-shadow: 0 0 8px var(--color-orange-primary);
+}
+
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.iconButton {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--color-charcoal-light);
+  border: 1px solid var(--color-gray-border);
+  color: var(--color-gray-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.iconButton svg {
+  width: 18px;
+  height: 18px;
+}
+
+.iconButton:hover {
+  color: #ffffff;
+  border-color: rgba(255, 107, 0, 0.5);
+  background: #2b2e36;
+}
+
+.notificationDot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-orange-primary);
+  box-shadow: 0 0 6px var(--color-orange-primary);
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background: var(--color-gray-border);
+  margin: 0 0.2rem;
+}
+
+
+.ctaButton {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-orange-gradient);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.6rem 1.15rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px var(--color-orange-glow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ctaButton svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(255, 107, 0, 0.4);
+}
+
+.ctaButton:hover svg {
+  transform: translateX(3px);
+}
+
+
+.mobileMenuToggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 22px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.mobileMenuToggle span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: var(--color-gray-light);
+  border-radius: 2px;
+}
+
+
+@media (max-width: 900px) {
+  .navMenu {
+    display: none;
+  }
+
+  .mobileMenuToggle {
+    display: flex;
+  }
+}
+
+@media (max-width: 560px) {
+  .container {
+    padding: 0 1rem;
+    height: 64px;
+  }
+
+  .ctaButton span {
+    display: none;
+  }
+
+  .ctaButton {
+    padding: 0.55rem;
+    border-radius: 8px;
+  }
+
+  .ctaButton svg {
+    margin: 0;
+  }
+
+  .divider {
+    display: none;
+  }
+}
